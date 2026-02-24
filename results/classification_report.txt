@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        test       0.12      0.33      0.17        18
+       train       0.90      0.71      0.79       155
+
+    accuracy                           0.67       173
+   macro avg       0.51      0.52      0.48       173
+weighted avg       0.82      0.67      0.73       173
